@@ -7,7 +7,8 @@ import { useTheme } from 'next-themes'
 import Container from './Container'
 
 const Comments = ({ className }: { className?: string }) => {
-  const { theme } = useTheme()
+  const { theme: storedTheme, forcedTheme } = useTheme()
+  const theme = forcedTheme ?? storedTheme
 
   return (
     <Container className={cn(className, 'mt-8')}>

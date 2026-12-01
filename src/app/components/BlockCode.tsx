@@ -29,7 +29,8 @@ type BlockCodeProps = {
 export default function BlockCode(props: BlockCodeProps) {
   const { block, className, defaultLanguage, updatedBlock, blurBlockClassName } = props
 
-  const { resolvedTheme } = useTheme()
+  const { resolvedTheme: storedTheme, forcedTheme } = useTheme()
+  const resolvedTheme = forcedTheme ?? storedTheme
 
   const { recordMap, blockOptions } = useNotionContext()
   const content = getBlockTitle(block, recordMap)

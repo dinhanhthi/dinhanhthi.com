@@ -1,6 +1,7 @@
 'use client'
 
 import useReadingProgress from '@/src/hooks/useReadingProgress'
+import { lightModeEnabled } from '@/src/lib/config'
 import { MENUS, MenuType } from '../../../data/menus'
 import Container from '../Container'
 import NavHidden from './NavHidden'
@@ -42,14 +43,14 @@ export default function Nav() {
                         <NavTopicItem uri={item.uri as string} label={item.name} key={item.uri} />
                       ))}
                       <NavHidden />
-                      <NavThemeToggle />
+                      {lightModeEnabled && <NavThemeToggle />}
                       <NavSearch />
                     </div>
 
                     {/* Mobile menu (dropdown + search) */}
                     <div className="flex flex-1 items-center justify-end gap-2 md:hidden">
                       <NavTopicsDropdown />
-                      <NavThemeToggle />
+                      {lightModeEnabled && <NavThemeToggle />}
                       <NavSearch />
                     </div>
                   </nav>
