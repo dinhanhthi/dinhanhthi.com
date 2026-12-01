@@ -3,6 +3,7 @@ import Nav from '@/src/app/components/nav/Nav'
 import { Metadata } from 'next'
 import Script from 'next/script'
 
+import { lightModeEnabled } from '@/src/lib/config'
 import { fraunces, openSans, quicksand } from '@/src/lib/fonts'
 import me from '../data/me'
 import Footer from './components/Footer'
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider
           attribute="data-theme"
           defaultTheme="dark"
+          forcedTheme={lightModeEnabled ? undefined : 'dark'}
           enableSystem
           disableTransitionOnChange
         >
