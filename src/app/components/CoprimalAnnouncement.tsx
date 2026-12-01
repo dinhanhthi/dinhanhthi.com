@@ -42,7 +42,7 @@ export function CoprimalBox() {
   return (
     <section
       data-pagefind-ignore
-      className="flex flex-col gap-3 rounded-lg border border-emerald-200/80 bg-emerald-50/90 p-4 sm:flex-row sm:items-start sm:gap-4 dark:border-emerald-300/20 dark:bg-emerald-300/10"
+      className="border-border-muted flex flex-col gap-3 rounded-lg border bg-slate-200/50 p-4 sm:flex-row sm:items-start sm:gap-4 dark:bg-white/5"
     >
       <CoprimalLogo size={44} />
       <div className="flex flex-col gap-2">
@@ -83,7 +83,7 @@ export function CoprimalBanner() {
   return (
     <div
       data-pagefind-ignore
-      className="border-y border-emerald-200/80 bg-emerald-50/90 px-4 py-2.5 dark:border-emerald-300/20 dark:bg-emerald-300/10"
+      className="border-border-muted border-y bg-slate-200/50 px-4 py-2.5 dark:bg-white/5"
     >
       <Container className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
         <CoprimalLogo size={22} />
