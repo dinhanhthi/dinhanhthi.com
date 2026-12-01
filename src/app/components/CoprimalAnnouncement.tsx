@@ -13,9 +13,9 @@ const links = [
   { label: '𝕏 @coprimal_dev', href: 'https://x.com/coprimal_dev' }
 ]
 
-// Coprimal brand blues (Bright Navy #225DB4, Blue #3977CF) for the primary action only
+// Coprimal brand Bright Navy #225DB4 for the primary action only (white text stays readable)
 const primaryButtonClass =
-  'border-transparent bg-[#225DB4] text-white hover:bg-[#11376E] hover:text-white dark:bg-[#3977CF] dark:hover:bg-[#225DB4]'
+  'border-transparent bg-[#225DB4] text-white hover:bg-[#11376E] hover:text-white dark:hover:text-white'
 
 function CoprimalLogo({ size }: { size: number }) {
   return (
@@ -42,7 +42,7 @@ export function CoprimalBox() {
   return (
     <section
       data-pagefind-ignore
-      className="flex flex-col gap-3 rounded-xl border border-emerald-300/70 bg-linear-to-br from-emerald-100 via-emerald-50 to-green-50 p-4 sm:flex-row sm:items-start sm:gap-4 dark:border-emerald-300/40 dark:from-emerald-300/25 dark:via-emerald-300/10 dark:to-green-200/5"
+      className="flex flex-col gap-3 rounded-lg border border-emerald-200/80 bg-emerald-50/90 p-4 sm:flex-row sm:items-start sm:gap-4 dark:border-emerald-300/20 dark:bg-emerald-300/10"
     >
       <CoprimalLogo size={44} />
       <div className="flex flex-col gap-2">
@@ -83,7 +83,7 @@ export function CoprimalBanner() {
   return (
     <div
       data-pagefind-ignore
-      className="border-y border-emerald-300/70 bg-linear-to-r from-emerald-100 via-emerald-50 to-green-50 px-4 py-2.5 dark:border-emerald-300/40 dark:from-emerald-300/25 dark:via-emerald-300/10 dark:to-green-200/5"
+      className="border-y border-emerald-200/80 bg-emerald-50/90 px-4 py-2.5 dark:border-emerald-300/20 dark:bg-emerald-300/10"
     >
       <Container className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
         <CoprimalLogo size={22} />
